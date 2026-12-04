@@ -12,7 +12,7 @@ The application demonstrates RESTful API development, database integration, fron
 - **Delete Tasks:** Remove tasks from the database.
 - **Complete Tasks:** Mark tasks as completed or pending.
 - **RESTful API:** Communicate between frontend and backend using HTTP requests.
-- **Cloud Deployment:** Deploy the frontend and backend on AWS.
+- **Planned Cloud Deployment:** Deploy the frontend and backend on AWS.
 
 ## 🛠️ Technologies Used
 
@@ -67,7 +67,8 @@ todo-list-app/
 │   │   ├── api.js
 │   │   ├── tasks.js
 │   │   └── main.js
-│   └── index.html
+│   ├── index.html
+│   └── snowflake.js
 │
 ├── README.md
 └── .gitignore
@@ -78,7 +79,7 @@ todo-list-app/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sakreach09t-blip/to_do_list-project.git
 cd to_do_list-project
 ```
 
@@ -196,6 +197,16 @@ MongoDB Atlas will be used as the cloud database.
 - **Backend API:** To be added
 - **GitHub Repository:** To be added
 
+## 📊 Requirement Status
+
+| Requirement | Status |
+|---|---|
+| Full-stack Node.js, Express, MongoDB, and JavaScript application | Implemented |
+| Create, view, update, delete, and complete tasks | Implemented |
+| Local development setup and environment example | Documented |
+| AWS deployment with EC2, S3, and CloudFront | Pending; deployment configuration and live links are not available yet |
+| Automated test suite | Not configured; manual API testing steps are listed below |
+
 ## 🧪 API Testing
 
 The backend API can be tested using Postman.
@@ -220,7 +231,7 @@ This project is developed for educational purposes to practice:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Sakreach**
 
 Full-Stack Development Student
 
