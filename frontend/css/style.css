@@ -249,6 +249,9 @@ a:focus-visible {
 .main-content {
   min-height: 100vh;
   margin-left: 252px;
+  background:
+    linear-gradient(rgb(255 252 244 / 82%), rgb(255 252 244 / 82%)),
+    url("../assets/images/todo_header_background.png") center top / cover fixed no-repeat;
 }
 
 .topbar {
@@ -1092,8 +1095,8 @@ body {
   border: 1px solid #ffead8;
   border-radius: 22px;
   background:
-    radial-gradient(ellipse at 90% 50%, rgb(255 210 169 / 42%), transparent 24rem),
-    linear-gradient(115deg, #fffefa 8%, #fff8ee 100%);
+    linear-gradient(90deg, rgb(255 252 244 / 88%) 0%, rgb(255 252 244 / 45%) 58%, rgb(255 252 244 / 12%) 100%),
+    url("../assets/images/todo_mountain_background.png") center / cover no-repeat;
   box-shadow: var(--shadow-card);
 }
 
@@ -1570,47 +1573,4 @@ h1 {
     pointer-events: none;
     overflow: hidden;
     z-index: 9999;
-}
-
-/* Individual Snowflake */
-.snowflake {
-    position: absolute;
-    top: -20px;
-    color: #1b4ef581;
-    user-select: none;
-    pointer-events: none;
-
-    text-shadow:
-        0 0 5px rgba(27, 78, 245, 0.558),
-        0 0 12px rgba(27, 78, 245, 0.408);
-
-    animation: snowfall linear infinite;
-}
-
-/* Falling Animation */
-@keyframes snowfall {
-    0% {
-        transform: translate3d(0, -10px, 0) rotate(0deg);
-        opacity: 0;
-    }
-
-    10% {
-        opacity: 0.9;
-    }
-
-    90% {
-        opacity: 0.8;
-    }
-
-    100% {
-        transform: translate3d(var(--wind, 0px), 105vh, 0) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-/* Respect reduced motion preferences */
-@media (prefers-reduced-motion: reduce) {
-    #snow-container {
-        display: none;
-    }
 }
