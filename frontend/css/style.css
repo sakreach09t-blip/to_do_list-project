@@ -978,13 +978,15 @@ h2 {
   place-items: center;
   border: 1px solid transparent;
   border-radius: 8px;
-  background: transparent;
-  color: #756d65;
-  transition: background-color 140ms ease;
+  background: var(--accent);
+  color: var(--surface);
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
 .icon-button:hover {
-  background: #f1ebe4;
+  border-color: var(--accent);
+  background: var(--surface);
+  color: var(--accent);
 }
 
 .dialog-header .material-icons {
@@ -995,6 +997,9 @@ h2 {
   display: grid;
   gap: 10px;
   padding: 21px 26px 25px;
+  background:
+    linear-gradient(rgb(255 252 244 / 68%), rgb(255 252 244 / 68%)),
+    url("../assets/images/view-orange.png") center 48% / cover no-repeat;
 }
 
 .form-hint {
