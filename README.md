@@ -68,7 +68,7 @@ todo-list-app/
 │   │   ├── tasks.js
 │   │   └── main.js
 │   ├── index.html
-│   └── snowflake.js
+│   
 │
 ├── README.md
 └── .gitignore
